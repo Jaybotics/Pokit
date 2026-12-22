@@ -207,9 +207,9 @@
   <!-- ============ PRIVACY ============ -->
   <section class="card" id="privacy">
     <h2>Privacy Policy</h2>
-    <p class="meta">Effective November 14th, 2026. Updated November 22nd, 2026.</p>
+    <p class="meta">Effective November 14th, 2026. Updated December 22nd, 2026.</p>
 
-    <nav class="toc" aria-label="In this policy"><strong>In this policy</strong><ol><li><a href="#p1">Information that stays on your device</a></li><li><a href="#p2">Plex</a></li><li><a href="#p3">Music information services</a></li><li><a href="#p4">Song recognition</a></li><li><a href="#p5">iCloud Backup (Pokit Pro)</a></li><li><a href="#p6">Purchases and tips</a></li><li><a href="#p7">Guest Mode (Pokit Pro)</a></li><li><a href="#p8">Photos, calendar and notifications</a></li><li><a href="#p9">Diagnostics and support emails</a></li><li><a href="#p10">Children</a></li><li><a href="#p11">Your choices</a></li><li><a href="#p12">Changes</a></li><li><a href="#p13">Contact</a></li></ol></nav>
+    <nav class="toc" aria-label="In this policy"><strong>In this policy</strong><ol><li><a href="#p1">Information that stays on your device</a></li><li><a href="#p2">Plex</a></li><li><a href="#p3">Music information services</a></li><li><a href="#p4">Song recognition</a></li><li><a href="#radio">Pokit Radio</a></li><li><a href="#p5">iCloud Backup (Pokit Pro)</a></li><li><a href="#p6">Purchases and tips</a></li><li><a href="#p7">Guest Mode (Pokit Pro)</a></li><li><a href="#p8">Photos, calendar and notifications</a></li><li><a href="#p9">Diagnostics and support emails</a></li><li><a href="#p10">Children</a></li><li><a href="#p11">Your choices</a></li><li><a href="#p12">Changes</a></li><li><a href="#p13">Contact</a></li></ol></nav>
     <p>This policy explains what Pokit Music Player ("Pokit", "the app") does with your information. Pokit is made by Jay Davis, an independent developer ("I", "me").</p>
 
     <div class="summary">
@@ -250,36 +250,42 @@
     <h3 id="p4">4. Song recognition</h3>
     <p>"Is this in my library?" uses Apple's ShazamKit. The microphone is only used after you tap to start, and only for a few seconds. ShazamKit turns the sound into a signature and Apple's Shazam service matches it. Pokit doesn't record or keep audio. Apple's privacy policy applies to ShazamKit.</p>
 
-    <h3 id="p5">5. iCloud Backup (Pokit Pro)</h3>
+    <h3 id="radio">5. Pokit Radio</h3>
+    <p>Pokit Radio plays live internet radio stations. The list of stations, the Popular, genre and country lists, and search all come from <a href="https://www.radio-browser.info/">Radio Browser</a>, a free, open directory of stations run by volunteers. Pokit sends Radio Browser what it needs to fill the screen you're on: a genre, a country code, the text you search for, or a station's stream address. Every request says it comes from "Pokit" and the app version, and Radio Browser can see your device's IP address. When you play a station that came from Radio Browser, Pokit tells Radio Browser which station was played (just the station, nothing about you), because Radio Browser asks apps to do this to keep its Popular list honest. Radio Browser's handling of this is covered by its own policies.</p>
+    <p>The music itself comes straight from each radio station's own server (or whoever streams for it), not through me or Radio Browser. Like any website, a station can see your device's IP address while you listen, and station logos load from the station's own website. Each station has its own privacy policy.</p>
+    <p><strong>Use My Location (optional).</strong> Near You normally shows popular stations in the country your phone is set to, without using your location. If you turn on <em>Use My Location</em>, iOS asks for permission, and Pokit then asks for your rough position (about a kilometer), only while you're using the app. To find stations near you, Pokit sends Radio Browser a rounded version of that position (to about a kilometer) and a search distance. To show the name of your town, it asks Apple's location service, which Apple handles under its own privacy policy. The rough position and town name are saved on your device for up to a day so Pokit doesn't keep asking. They're not included in iCloud Backup, and turning Use My Location off deletes them. Your location is never sent to me.</p>
+    <p><strong>Adding your own station.</strong> When you add a station by its stream address, Pokit asks Radio Browser whether it already knows that address, so it can fill in the name and picture. If it doesn't, Pokit briefly connects to the stream to read the name and website the station sends with it, and may load that website's home page to find its icon. Stations you add or save as favorites are kept on your device (and in iCloud Backup if you use it).</p>
+
+    <h3 id="p5">6. iCloud Backup (Pokit Pro)</h3>
     <p>If you turn on Backup, Pokit saves one file to your own iCloud Drive with your settings, pins, listening history and Stats. Your Plex sign-in, downloads and cached songs are not included. The file is stored by Apple in your iCloud account. I can't see it. You can delete it in the Files app or in iOS Settings &gt; your name &gt; iCloud.</p>
 
-    <h3 id="p6">6. Purchases and tips</h3>
+    <h3 id="p6">7. Purchases and tips</h3>
     <p>Pokit Pro and tips are bought through Apple's App Store. Apple handles payment and I never receive your card details. Pokit checks on your device whether you own Pro. I only receive the regular sales reports Apple gives all developers, which don't identify you personally.</p>
 
-    <h3 id="p7">7. Guest Mode (Pokit Pro)</h3>
+    <h3 id="p7">8. Guest Mode (Pokit Pro)</h3>
     <p>Guest Mode lets friends on the same Wi-Fi add songs to your queue from a web page that runs on your phone. Guests type a name (up to 24 characters) and can pick songs and send short messages. This stays on your local network between their browser and your phone. It is never sent to me, and guests never connect to your Plex server or see your Plex sign-in.</p>
 
-    <h3 id="p8">8. Photos, calendar and notifications</h3>
+    <h3 id="p8">9. Photos, calendar and notifications</h3>
     <ul>
       <li><strong>Photos:</strong> Pokit asks to <em>add</em> photos only when you save a share image. If you pick a picture as a cover (for example for a playlist), it's resized and uploaded to your own Plex server.</li>
       <li><strong>Calendar:</strong> "Add to Calendar" for an upcoming release opens Apple's standard event screen. Nothing is added unless you save it.</li>
       <li><strong>Notifications:</strong> Release reminders are scheduled on your device. Pokit doesn't use push notifications.</li>
     </ul>
 
-    <h3 id="p9">9. Diagnostics and support emails</h3>
+    <h3 id="p9">10. Diagnostics and support emails</h3>
     <p>Pokit keeps a diagnostic log on your device to help fix problems. It can include what the app was doing, your device model, iOS version and crash reports that iOS hands to the app. The log never leaves your device unless you choose to send it with <em>Report a Problem</em> or export it. Before it's attached, Pokit removes your Plex sign-in, email addresses, web addresses and server addresses. The email opens in your own Mail app so you can read it before sending, and you can turn the attachment off.</p>
     <p>If you email me, I'll see your email address and whatever you include, and I'll use it only to answer you and fix the problem. Ask and I'll delete it. Separately, if you've turned on <em>Share With App Developers</em> in iOS Settings, Apple may give me anonymous crash reports, as it does for every app.</p>
 
-    <h3 id="p10">10. Children</h3>
+    <h3 id="p10">11. Children</h3>
     <p>Pokit isn't directed at children under 13 and doesn't knowingly collect information from anyone.</p>
 
-    <h3 id="p11">11. Your choices</h3>
-    <p>You can sign out at any time, reset Pokit in Settings, delete your iCloud backup, deny or remove microphone and photo permissions in iOS Settings, or delete the app. Because I don't hold your data, there is nothing on my side to delete unless you've emailed me.</p>
+    <h3 id="p11">12. Your choices</h3>
+    <p>You can sign out at any time, reset Pokit in Settings, delete your iCloud backup, turn off Use My Location for Pokit Radio, deny or remove microphone, location and photo permissions in iOS Settings, or delete the app. Because I don't hold your data, there is nothing on my side to delete unless you've emailed me.</p>
 
-    <h3 id="p12">12. Changes</h3>
+    <h3 id="p12">13. Changes</h3>
     <p>If this policy changes, I'll update this page and the date at the top.</p>
 
-    <h3 id="p13">13. Contact</h3>
+    <h3 id="p13">14. Contact</h3>
     <p>Questions about privacy: <a href="mailto:pokitmusicplayer@proton.me">pokitmusicplayer@proton.me</a></p>
     <p class="totop"><a href="#top">Back to top</a></p>
   </section>
